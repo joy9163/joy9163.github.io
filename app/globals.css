@@ -499,6 +499,7 @@ a:focus-visible {
 .photo-grid--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .photo-grid--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .photo-grid--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.photo-grid--gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 
 .photo-grid figure {
   margin: 0;

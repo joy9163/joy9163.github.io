@@ -1,6 +1,5 @@
 export const SITE = {
   name: 'Jiayin Zhang',
-  nameCn: '张佳音',
   tagline: 'Atmospheric Science · Urban air quality · BVOCs · ML',
   role: 'Undergraduate Visiting Researcher at Stanford and Duke',
   affiliation:

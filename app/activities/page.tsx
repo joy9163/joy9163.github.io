@@ -11,7 +11,6 @@ type Entry = {
   location?: string
   description: string
   items?: string[]
-  photos?: string[]
 }
 
 const competitions: Entry[] = [
@@ -42,12 +41,6 @@ const competitions: Entry[] = [
       'Integrated hydrodynamic, epidemiological, and community intelligence data',
       'Built decision-support tooling for flooding and epidemic prevention',
     ],
-    photos: [
-      '/activities/cop30/photo1.jpg',
-      '/activities/cop30/photo2.jpg',
-      '/activities/cop30/photo3.jpg',
-      '/activities/cop30/photo4.jpg',
-    ],
   },
 ]
 
@@ -69,10 +62,6 @@ const service: Entry[] = [
     period: '2024 – 2026',
     description:
       'Serve three consecutive terms (2024, 2025, and 2026), including the 28th and 29th congresses. Represent student interests and contribute to university-level student affairs and campus initiatives.',
-    photos: [
-      '/activities/student-congress/photo1.jpg',
-      '/activities/student-congress/photo2.jpg',
-    ],
   },
   {
     title: 'Class Monitor',
@@ -80,7 +69,6 @@ const service: Entry[] = [
     period: '09/2024 – 09/2025',
     description:
       'Organised academic, social, and intercollegiate activities for undergraduate students.',
-    photos: ['/activities/class-monitor/photo1.jpg'],
   },
   {
     title: 'Outstanding Research Report',
@@ -88,7 +76,6 @@ const service: Entry[] = [
     period: '2024',
     description:
       'Awarded Outstanding Research Report in the university summer social practice program.',
-    photos: ['/activities/class-monitor/photo2.jpg'],
   },
   {
     title: 'Student Ambassador',
@@ -103,27 +90,17 @@ const service: Entry[] = [
     period: '10/2024 – Present',
     description:
       'Perform as a guzheng player in the university ensemble, contributing to the preservation and promotion of traditional Chinese music.',
-    photos: [
-      '/activities/guzheng/photo1.jpg',
-      '/activities/guzheng/photo2.jpg',
-      '/activities/guzheng/photo3.jpg',
-    ],
   },
 ]
 
-function Photos({ photos, alt }: { photos?: string[]; alt: string }) {
-  if (!photos || photos.length === 0) return null
-  const n = Math.min(photos.length, 4)
-  return (
-    <div className={`photo-grid photo-grid--${n}`}>
-      {photos.map((src, i) => (
-        <figure key={src}>
-          <Image src={src} alt={`${alt} — photo ${i + 1}`} width={640} height={480} />
-        </figure>
-      ))}
-    </div>
-  )
-}
+const gallery = [
+  { src: '/activities/cop30/photo1.jpg', alt: 'At COP30, Belém' },
+  { src: '/activities/cop30/photo2.jpg', alt: 'Hackathon finalist certificate' },
+  { src: '/activities/cop30/photo3.jpg', alt: 'Presenting Sentinella at the China Pavilion, COP30' },
+  { src: '/activities/cop30/photo4.jpg', alt: 'Group photo at the China Pavilion, COP30' },
+  { src: '/activities/guzheng/photo1.jpg', alt: 'Guzheng performance' },
+  { src: '/activities/class-monitor/photo1.jpg', alt: 'Class visit with the Nanjing–Helsinki Institute' },
+]
 
 function EntryList({ entries }: { entries: Entry[] }) {
   return (
@@ -143,7 +120,6 @@ function EntryList({ entries }: { entries: Entry[] }) {
               ))}
             </ul>
           )}
-          <Photos photos={entry.photos} alt={entry.title} />
         </li>
       ))}
     </ul>
@@ -167,6 +143,15 @@ export default function Activities() {
 
       <h2>Outside work</h2>
       <p>Guzheng · badminton · gym.</p>
+
+      <h2>Gallery</h2>
+      <div className="photo-grid photo-grid--gallery">
+        {gallery.map((photo) => (
+          <figure key={photo.src}>
+            <Image src={photo.src} alt={photo.alt} width={800} height={600} />
+          </figure>
+        ))}
+      </div>
     </SiteLayout>
   )
 }

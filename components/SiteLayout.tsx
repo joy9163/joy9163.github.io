@@ -54,7 +54,6 @@ function AuthorSidebar() {
       </Link>
       <div className="author__profile">
         <h2 className="author__name">{SITE.name}</h2>
-        <p className="author__pronouns">{SITE.nameCn}</p>
         <p className="author__bio">
           Undergraduate visiting researcher at <strong>Duke</strong> and{' '}
           <strong>Stanford</strong>, in the Sino-Finnish
