@@ -96,7 +96,6 @@ const service: Entry[] = [
     period: '02/2025 – Present',
     description:
       'Facilitate communication between faculty and students and support international academic engagement.',
-    photos: ['/activities/ncsu/photo1.JPG'],
   },
   {
     title: 'Guzheng Performer',
