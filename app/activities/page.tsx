@@ -142,7 +142,7 @@ export default function Activities() {
       <EntryList entries={service} />
 
       <h2>Outside work</h2>
-      <p>Guzheng · badminton · gym.</p>
+      <p>Guzheng · badminton · gym · travelling.</p>
 
       <h2>Gallery</h2>
       <div className="photo-grid photo-grid--gallery">
