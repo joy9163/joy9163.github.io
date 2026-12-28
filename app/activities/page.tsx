@@ -61,7 +61,7 @@ const service: Entry[] = [
     organization: 'Nanjing University Student Representative Congress',
     period: '2024 – 2026',
     description:
-      'Serve three consecutive terms (2024, 2025, and 2026), including the 28th and 29th congresses. Represent student interests and contribute to university-level student affairs and campus initiatives.',
+      'Serve three consecutive terms (2024, 2025, and 2026), including the 28th, 29th, and 30th congresses. Represent student interests and contribute to university-level student affairs and campus initiatives.',
   },
   {
     title: 'Class Monitor',
@@ -98,6 +98,8 @@ const gallery = [
   { src: '/activities/cop30/photo2.jpg', alt: 'Hackathon finalist certificate' },
   { src: '/activities/cop30/photo3.jpg', alt: 'Presenting Sentinella at the China Pavilion, COP30' },
   { src: '/activities/cop30/photo4.jpg', alt: 'Group photo at the China Pavilion, COP30' },
+  { src: '/activities/geneva/photo1.jpg', alt: 'Palais des Nations, Geneva' },
+  { src: '/activities/geneva/photo2.jpg', alt: 'UNITAR & Nanjing University UN Immersion Programme, Geneva' },
   { src: '/activities/guzheng/photo1.jpg', alt: 'Guzheng performance' },
   { src: '/activities/class-monitor/photo1.jpg', alt: 'Class visit with the Nanjing–Helsinki Institute' },
 ]
